@@ -175,4 +175,14 @@ CMakeLists.txt.user*
 build.ninja
 2D_Optics_autogen/deps
 2D_Optics_autogen/EWIEGA46WW/moc_mainwindow.cpp
+/Testing
 /CMakeFiles
+/2D_Optics_autogen
+/.qtcreator
+/.qtc_clangd
+/.qtc
+/.qt
+/.cmake
+CMakeCache.txt
+CMakeCache.txt.prev
+cmake_install.cmake
